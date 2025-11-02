@@ -1,0 +1,299 @@
+/* ==================== Custom Portfolio Theme CSS ==================== */
+
+/* Color Variables */
+:root {
+    --primary-color: #1e293b;
+    --primary-hover: #0f172a;
+    --primary-light: #334155;
+  
+    --accent-color: #3b82f6;
+    --accent-hover: #2563eb;
+    --accent-light: #60a5fa;
+  
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8fafc;
+    --bg-tertiary: #e2e8f0;
+  
+    --text-primary: #1e293b;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --text-light: #94a3b8;
+  
+    --border-color: #e2e8f0;
+    --border-hover: #cbd5e1;
+  
+    --success-color: #10b981;
+    --error-color: #ef4444;
+    --warning-color: #f59e0b;
+  
+    --shadow-light: rgba(0,0,0,0.1);
+    --shadow-medium: rgba(0,0,0,0.15);
+    --shadow-dark: rgba(0,0,0,0.25);
+  }
+  
+  /* Dark Theme Variables */
+  [data-theme="dark"] {
+    --primary-color: #f8fafc;
+    --primary-hover: #ffffff;
+    --primary-light: #e2e8f0;
+  
+    --accent-color: #60a5fa;
+    --accent-hover: #3b82f6;
+    --accent-light: #93c5fd;
+  
+    --bg-primary: #0f172a;
+    --bg-secondary: #1e293b;
+    --bg-tertiary: #334155;
+  
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --text-light: #64748b;
+  
+    --border-color: #334155;
+    --border-hover: #475569;
+  
+    --shadow-light: rgba(0,0,0,0.3);
+    --shadow-medium: rgba(0,0,0,0.4);
+    --shadow-dark: rgba(0,0,0,0.6);
+  }
+  
+  /* Global Styles */
+  * {
+    transition: all 0.3s ease;
+  }
+  
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+  }
+  
+  /* Headers */
+  header {
+    background-color: rgba(248,250,252,0.8);
+    border-bottom: 1px solid var(--border-color);
+  }
+  [data-theme="dark"] header {
+    background-color: rgba(15,23,42,0.8);
+  }
+  
+  /* Navigation Links */
+  nav a {
+    color: var(--text-secondary);
+  }
+  nav a:hover {
+    color: var(--accent-color);
+  }
+  
+  /* Buttons */
+  .btn-primary {
+    background-color: var(--primary-color);
+    color: var(--bg-primary);
+    border: 1px solid var(--primary-color);
+  }
+  .btn-primary:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    box-shadow: 0 4px 12px var(--shadow-medium);
+    transform: translateY(-2px);
+  }
+  
+  .btn-secondary {
+    background-color: var(--bg-primary);
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+  }
+  .btn-secondary:hover {
+    background-color: var(--bg-secondary);
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+  }
+  
+  .btn-accent {
+    background-color: var(--accent-color);
+    color: white;
+    border: 1px solid var(--accent-color);
+  }
+  .btn-accent:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+  }
+  
+  /* Cards */
+  .card {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 1px 3px var(--shadow-light);
+  }
+  .card:hover {
+    border-color: var(--border-hover);
+    box-shadow: 0 4px 6px var(--shadow-medium);
+    transform: translateY(-2px);
+  }
+  
+  /* Badges */
+  .badge {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+  }
+  .badge:hover {
+    background-color: var(--accent-color);
+    color: white;
+    border-color: var(--accent-color);
+    transform: scale(1.05);
+  }
+  
+  /* Hero Section */
+  .hero-gradient {
+    background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+  }
+  
+  /* Skills Section */
+  .skills-section {
+    background-color: var(--bg-secondary);
+  }
+  
+  /* Achievement Numbers */
+  .achievement-number {
+    color: var(--accent-color);
+    text-shadow: 0 0 10px rgba(59,130,246,0.3);
+  }
+  
+  /* Forms */
+  .form-input {
+    background-color: var(--bg-primary);
+    border: 2px solid var(--border-color);
+    color: var(--text-primary);
+  }
+  .form-input:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+    outline: none;
+  }
+  .form-label {
+    color: var(--text-primary);
+  }
+  
+  /* Links */
+  a {
+    color: var(--text-primary);
+  }
+  a:hover {
+    color: var(--accent-color);
+  }
+  .text-accent {
+    color: var(--accent-color);
+  }
+  
+  /* Section Backgrounds */
+  .bg-alternate {
+    background-color: var(--bg-secondary);
+  }
+  
+  /* Footer */
+  footer {
+    background-color: var(--bg-primary);
+    border-top: 1px solid var(--border-color);
+  }
+  
+  /* Theme Toggle Button */
+  .theme-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .theme-toggle:hover {
+    background-color: var(--accent-color);
+    color: white;
+  }
+  .theme-toggle svg {
+    width: 18px;
+    height: 18px;
+    transition: transform 0.3s ease;
+  }
+  
+  /* Scroll & header */
+  header.scrolled {
+    box-shadow: 0 2px 20px var(--shadow-light);
+    backdrop-filter: blur(20px);
+  }
+  
+  /* Form group focus/fill */
+  .form-group.focused .form-input {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+  }
+  .form-group.filled .form-label {
+    color: var(--accent-color);
+  }
+  
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background-color: var(--bg-secondary);
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--accent-color);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--accent-hover);
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .theme-toggle {
+      width: 40px;
+      height: 40px;
+    }
+  }
+  
+  /* Special Effects */
+  .glow-effect {
+    box-shadow: 0 0 20px rgba(59,130,246,0.3);
+  }
+  .gradient-text {
+    background: linear-gradient(135deg, var(--accent-color), var(--accent-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  /* Resume CTA */
+  .resume-cta {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+  }
+  [data-theme="dark"] .resume-cta {
+    background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+  }
+  
+  /* Contact / Blog / Social */
+  .contact-card {
+    border: 2px solid var(--accent-color);
+    background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  }
+  .blog-post:hover {
+    box-shadow: 0 8px 25px var(--shadow-medium);
+    border-color: var(--accent-color);
+  }
+  .social-icon:hover {
+    color: var(--accent-color);
+    transform: scale(1.2);
+  }
+  
+  /* Loading / Status */
+  .loading { opacity: 0.7; pointer-events: none; }
+  .success { color: var(--success-color); border-color: var(--success-color); }
+  .error { color: var(--error-color); border-color: var(--error-color); }
+  .warning { color: var(--warning-color); border-color: var(--warning-color); }
+  

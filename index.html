@@ -1,0 +1,667 @@
+
+<!--
+Title: Rahman Zawad — Go Backend Developer & LinkedIn/Marketing Strategist
+Description: Polished one-page portfolio showcasing Go backend development and LinkedIn/marketing expertise, projects, services, testimonials, and contact. 
+Keywords: Go developer, backend engineer, LinkedIn growth, B2B marketing, sales enablement
+
+Checklist: 
+1) Replace name and headline with your exact details.
+2) Add real project links and live demos for each card.
+3) Update resume PDF link in the JS (resumeUrl).
+4) Swap testimonials with real quotes, names, and roles.
+5) Insert real screenshots for project placeholders.
+6) Update contact details: email, LinkedIn, GitHub, and WhatsApp.
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZAWAD — Software Engineer & Social Media Marketing Strategist</title>
+  <meta name="description" content="Polished one-page portfolio showcasing Go backend development and LinkedIn/marketing expertise, projects, services, testimonials, and contact." />
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#0f172a" />
+  <script src="script.js" defer></script>
+</head>
+<body class="antialiased text-slate-800 bg-white selection:bg-slate-900 selection:text-white">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:bg-slate-900 focus:text-white focus:px-3 focus:py-2 rounded">
+    Skip to content
+  </a>
+  <header class="border-b border-slate-200 bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50" role="banner">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between h-16" aria-label="Primary">
+        <div class="flex items-center gap-3">
+          
+          <span class="font-semibold text-slate-900">K M ZAWAD BIN RAHMAN</span>
+          <span class="hidden sm:inline text-slate-400">•</span>
+          <span class="hidden sm:inline text-sm text-slate-600">Software Engineer & Social Media Marketing</span>
+        </div>
+        <div class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#about" class="hover:text-slate-900 text-slate-600">About</a>
+          <a href="#skills" class="hover:text-slate-900 text-slate-600">Skills</a>
+          <a href="#projects" class="hover:text-slate-900 text-slate-600">Projects</a>
+          <a href="#services" class="hover:text-slate-900 text-slate-600">Services</a>
+          <a href="#contact" class="hover:text-slate-900 text-slate-600">Contact</a>
+          <button onclick="window.open('Assets/resume.pdf')" 
+            class="inline-flex items-center gap-2 bg-slate-900 text-white px-3 py-2 rounded-md hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-400" 
+            aria-label="Download resume">
+           <svg width="16" height="16" viewBox="0 0 24 24" class="opacity-90" aria-hidden="true">
+             <path fill="currentColor" d="M12 16l4-5h-3V4h-2v7H8l4 5zm-7 2h14v2H5v-2z"/>
+           </svg>
+           Resume
+         </button>
+         
+         
+        </div>
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-slate-400" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+        </button>
+      </nav>
+      <div id="mobileMenu" class="md:hidden hidden pb-4" role="region" aria-label="Mobile">
+        <div class="flex flex-col gap-2 text-sm">
+          <a href="#about" class="px-2 py-2 rounded hover:bg-slate-100">About</a>
+          <a href="#skills" class="px-2 py-2 rounded hover:bg-slate-100">Skills</a>
+          <a href="#projects" class="px-2 py-2 rounded hover:bg-slate-100">Projects</a>
+          <a href="#services" class="px-2 py-2 rounded hover:bg-slate-100">Services</a>
+          <a href="#contact" class="px-2 py-2 rounded hover:bg-slate-100">Contact</a>
+          <button id="resumeTopMobile" class="mt-1 inline-flex items-center gap-2 bg-slate-900 text-white px-3 py-2 rounded-md hover:bg-slate-800">Resume</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+     
+    <section class="relative overflow-hidden hero-gradient">
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-50 to-white"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <p class="text-slate-600 text-sm tracking-wide uppercase mb-3">Software Engineer • Marketing Strategist</p>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight 
+            bg-gradient-to-r from-slate-900 via-indigo-700 to-blue-500 
+            bg-clip-text text-transparent drop-shadow-sm">
+   ZAWAD BIN RAHMAN
+ </h1>
+ 
+            <p class="mt-4 text-lg text-slate-700">
+              Turning ideas into results—whether it’s web development or sales & marketing strategy. I help businesses grow with optimized content and smart solutions.           </p>
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="#projects" class="btn-primary inline-flex items-center justify-center rounded-md px-5 py-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-slate-400" aria-label="View projects">View Projects</a>
+              <!-- GitHub button -->
+              <a href="https://github.com/zawad17"
+              id="heroCtaGitHub"
+              class="btn-secondary inline-flex items-center justify-center rounded-md px-5 py-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-slate-400" 
+              aria-label="View GitHub" target="_blank">
+              <!-- GitHub SVG icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.09-.745.082-.73.082-.73 1.205.085 1.84 1.238 1.84 1.238 1.07 1.835 2.807 1.305 3.492.997.108-.775.418-1.305.76-1.605-2.665-.305-5.466-1.332-5.466-5.93 0-1.31.468-2.382 1.236-3.222-.124-.304-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 3-.404c1.02.005 2.047.138 3 .404 2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.872.12 3.176.77.84 1.236 1.912 1.236 3.222 0 4.61-2.804 5.623-5.475 5.922.43.37.823 1.096.823 2.21 0 1.595-.014 2.882-.014 3.27 0 .322.216.694.825.576C20.565 21.795 24 17.296 24 12c0-6.63-5.373-12-12-12z"/>
+              </svg>
+              View GitHub
+              </a>
+                            <a href="#contact" class="btn-accent inline-flex items-center justify-center rounded-md px-5 py-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-slate-400" aria-label="Contact Rahman">Let's Talk</a>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-2" aria-label="Key highlights">
+              <span class="badge px-3 py-1 rounded-full text-xs">Microservices</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">GoLang</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">gRPC / REST</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Django / Fast API</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">PostgreSQL</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">LinkedIn Growth</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">B2B Funnels</span>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="aspect-[4/3] rounded-2xl border border-slate-200 bg-gradient-to-tr from-slate-50 to-white grid place-content-center overflow-hidden">
+              <img src="Assets/mypic.jpg"
+                   alt="K M Zawad Bin Rahman" 
+                   class="rounded-2xl object-cover w-full h-full" />
+            </div>
+            
+            <p class="sr-only">Hero visual / headshot of K M Zawad Bin Rahman.</p>
+          </div>
+          
+          
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 sm:py-20">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">About</h2>
+        <p class="mt-4 text-slate-700">
+          "I bridge engineering and GTM. I build fast, observable backends using Go and Python—then translate product value into simple stories that win on LinkedIn and in the inbox."        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills-section py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center">Skills</h2>
+        <div class="mt-10 grid md:grid-cols-2 gap-8">
+          <div class="card rounded-xl p-6">
+            <h3 class="font-semibold text-slate-900">Technical (Go)</h3>
+            <p class="text-sm text-slate-600 mt-1">Production-grade services with crisp APIs and clean observability.</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="badge px-3 py-1 rounded-full text-xs">Go</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">gRPC</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">REST</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">PostgreSQL</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Redis</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Docker</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Kubernetes</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">CI/CD</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Tracing/Prometheus</span>
+            </div>
+          </div>
+          <div class="card rounded-xl p-6">
+            <h3 class="font-semibold text-slate-900">Business (Marketing & Sales)</h3>
+            <p class="text-sm text-slate-600 mt-1">Revenue-focused strategy across content, pipeline, and positioning.</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="badge px-3 py-1 rounded-full text-xs">LinkedIn Growth</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">B2B Copywriting</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Outbound</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Email Sequences</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Page Optimization</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Positioning</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">Funnels & Analytics</span>
+              <span class="badge px-3 py-1 rounded-full text-xs">PLG Handoff</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center">Projects</h2>
+        <div class="mt-10 grid lg:grid-cols-2 gap-6">
+          <!-- Dev Projects -->
+          <div class="space-y-4" aria-label="Development projects">
+            <h3 class="font-semibold text-slate-900">Development</h3>
+
+            <article class="rounded-xl border border-slate-200 overflow-hidden bg-white">
+              <div class="aspect-[16/9] bg-slate-100 grid place-content-center">
+                <img src="" alt="API Gateway placeholder screenshot" class="sr-only" />
+                <svg width="64" height="64" viewBox="0 0 24 24" class="text-slate-300" aria-hidden="true"><path fill="currentColor" d="M4 5h16v14H4zM2 3v18h20V3H2zM6 7h6v2H6zm0 4h12v2H6z"/></svg>
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-slate-900">Go API Gateway</h4>
+                <p class="text-sm text-slate-600 mt-1">High-throughput gateway with rate limiting, JWT auth, and request tracing.</p>
+                <div class="mt-3 flex items-center gap-2 text-xs text-slate-600">
+                  <span class="px-2 py-1 bg-slate-100 rounded">Go</span>
+                  <span class="px-2 py-1 bg-slate-100 rounded">Envoy</span>
+                  <span class="px-2 py-1 bg-slate-100 rounded">OpenTelemetry</span>
+                </div>
+                <div class="mt-4 flex gap-3">
+                  <a href="#" class="text-sm text-slate-900 hover:underline" aria-label="View code for Go API Gateway">Code</a>
+                  <a href="#" class="text-sm text-slate-900 hover:underline" aria-label="View live demo for Go API Gateway">Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 overflow-hidden bg-white">
+              <div class="aspect-[16/9] bg-slate-100 grid place-content-center">
+                <img src="" alt="Event-driven microservice placeholder screenshot" class="sr-only" />
+                <svg width="64" height="64" viewBox="0 0 24 24" class="text-slate-300" aria-hidden="true"><path fill="currentColor" d="M3 5h18v2H3zm4 4h10v2H7zm-4 4h18v2H3zm4 4h10v2H7z"/></svg>
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-slate-900">Event-Driven Billing</h4>
+                <p class="text-sm text-slate-600 mt-1">Kafka-based billing microservice with exactly-once semantics and retries.</p>
+                <div class="mt-3 flex items-center gap-2 text-xs text-slate-600">
+                  <span class="px-2 py-1 bg-slate-100 rounded">Go</span>
+                  <span class="px-2 py-1 bg-slate-100 rounded">Kafka</span>
+                  <span class="px-2 py-1 bg-slate-100 rounded">Postgres</span>
+                </div>
+                <div class="mt-4 flex gap-3">
+                  <a href="#" class="text-sm text-slate-900 hover:underline" aria-label="View code for Event-Driven Billing">Code</a>
+                  <a href="#" class="text-sm text-slate-900 hover:underline" aria-label="View live demo for Event-Driven Billing">Demo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Marketing Projects -->
+          <div class="space-y-4" aria-label="Marketing projects">
+            <h3 class="font-semibold text-slate-900">Marketing & Growth</h3>
+
+            <article class="rounded-xl border border-slate-200 overflow-hidden bg-white">
+              <div class="aspect-[16/9] bg-slate-100 grid place-content-center">
+                <img src="" alt="LinkedIn content system placeholder screenshot" class="sr-only" />
+                <svg width="64" height="64" viewBox="0 0 24 24" class="text-slate-300" aria-hidden="true"><path fill="currentColor" d="M4 4h16v16H4zM7 7h10v2H7zm0 4h10v2H7zm0 4h6v2H7z"/></svg>
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-slate-900">LinkedIn Content Engine</h4>
+                <p class="text-sm text-slate-600 mt-1">Built a 4‑pillar content system that drove steady inbound and 30% reply rates.</p>
+                <div class="mt-3 flex items-center gap-2 text-xs text-slate-600">
+                  <span class="px-2 py-1 bg-slate-100 rounded">Content Strategy</span>
+                  <span class="px-2 py-1 bg-slate-100 rounded">Analytics</span>
+                </div>
+                <div class="mt-4 flex gap-3">
+                  <a href="#" class="text-sm text-slate-900 hover:underline" aria-label="View framework details">Framework</a>
+                  <a href="#" class="text-sm text-slate-900 hover:underline" aria-label="View case study">Case Study</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 overflow-hidden bg-white">
+              <div class="aspect-[16/9] bg-slate-100 grid place-content-center">
+                <img src="" alt="Outbound funnel placeholder screenshot" class="sr-only" />
+                <svg width="64" height="64" viewBox="0 0 24 24" class="text-slate-300" aria-hidden="true"><path fill="currentColor" d="M4 5h16l-6 9v5H10v-5L4 5z"/></svg>
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-slate-900">Outbound-to-Demo Funnel</h4>
+                <p class="text-sm text-slate-600 mt-1">Messaging + list ops + nurture sequences that cut CAC and booked demos.</p>
+                <div class="mt-3 flex items-center gap-2 text-xs text-slate-600">
+                  <span class="px-2 py-1 bg-slate-100 rounded">Sales Enablement</span>
+                  <span class="px-2 py-1 bg-slate-100 rounded">Email</span>
+                </div>
+                <div class="mt-4 flex gap-3">
+                  <a href="#" class="text-sm text-slate-900 hover:underline" aria-label="View playbook">Playbook</a>
+                  <a href="#" class="text-sm text-slate-900 hover:underline" aria-label="View metrics">Metrics</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16 sm:py-20 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center">Services</h2>
+        <div class="mt-10 grid md:grid-cols-3 gap-6">
+          <div class="rounded-xl border border-slate-200 bg-white p-6">
+            <h3 class="font-semibold text-slate-900">Go Backend</h3>
+            <p class="text-sm text-slate-600 mt-1">APIs, data models, observability, and performance tuning end‑to‑end.</p>
+            <ul class="mt-4 text-sm text-slate-700 list-disc list-inside space-y-1">
+              <li>Microservices & APIs</li>
+              <li>DB design & migrations</li>
+              <li>Tracing & SLOs</li>
+            </ul>
+            <a href="#contact" class="mt-4 inline-block text-sm text-slate-900 hover:underline">Get a quote</a>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6">
+            <h3 class="font-semibold text-slate-900">LinkedIn & Content</h3>
+            <p class="text-sm text-slate-600 mt-1">ICP‑driven narratives that attract leads and build authority.</p>
+            <ul class="mt-4 text-sm text-slate-700 list-disc list-inside space-y-1">
+              <li>Thought leadership</li>
+              <li>Newsletter & posts</li>
+              <li>Content calendars</li>
+            </ul>
+            <a href="#contact" class="mt-4 inline-block text-sm text-slate-900 hover:underline">Plan a sprint</a>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6">
+            <h3 class="font-semibold text-slate-900">Sales Enablement</h3>
+            <p class="text-sm text-slate-600 mt-1">Messaging, sequences, and assets that move deals forward.</p>
+            <ul class="mt-4 text-sm text-slate-700 list-disc list-inside space-y-1">
+              <li>Outbound copy</li>
+              <li>Demo flow & decks</li>
+              <li>Case studies</li>
+            </ul>
+            <a href="#contact" class="mt-4 inline-block text-sm text-slate-900 hover:underline">Start a pilot</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center">Testimonials</h2>
+        <div class="mt-10 grid md:grid-cols-3 gap-6">
+          <figure class="rounded-xl border border-slate-200 bg-white p-6">
+            <blockquote class="text-slate-700">“Zawad, you consistently share valuable insights, and your approach to sales is highly effective. You engage with customers promptly and ensure a smooth onboarding process.”</blockquote>
+            <figcaption class="mt-3 text-sm text-slate-600">CEO, Innovative Skills LTD</figcaption>
+          </figure>
+          <figure class="rounded-xl border border-slate-200 bg-white p-6">
+            <blockquote class="text-slate-700">"You respond very promptly, and whenever I bring a problem to you, you resolve it quickly. Even during your busy schedule, you make an effort to give me your time."</blockquote>
+            <figcaption class="mt-3 text-sm text-slate-600">Client, Innovative Skills LTD</figcaption>
+          </figure>
+          <figure class="rounded-xl border border-slate-200 bg-white p-6">
+            <blockquote class="text-slate-700">"Your LinkedIn, Instagram, and Facebook posts are excellent and highly engaging. One of your posts reached 5,000+ people in just a day! I also really like the Webpage that you created."</blockquote>
+            <figcaption class="mt-3 text-sm text-slate-600">Business Software Client</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Teasers -->
+    <section class="py-16 sm:py-20 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center">Blog</h2>
+        <div class="mt-10 grid md:grid-cols-3 gap-6">
+    
+          <!-- Post 1 -->
+          <article class="rounded-xl border border-slate-200 bg-white p-6 hover:shadow-lg transition-shadow duration-200">
+            <h3 class="font-semibold text-slate-900">Fast-Track Your Career: Skill Alone Isn’t Enough!</h3>
+            <p class="text-sm text-slate-600 mt-2">Learning a skill is just the start. To grow fast, especially as a fresher, research industry demand, analyze job roles, plan small projects, and build your network</p>
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7363592028569419776/" target="_blank" 
+               class="mt-3 inline-flex items-center gap-2 text-sm text-slate-900 hover:underline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.05c.53-1 1.82-2.2 3.75-2.2 4 0 4.75 2.6 4.75 6V24h-4v-7.5c0-1.78-.03-4.07-2.48-4.07-2.48 0-2.86 1.94-2.86 3.94V24h-4V8z"/>
+              </svg>
+              Read on LinkedIn
+            </a>
+          </article>
+    
+          <!-- Post 2 -->
+          <article class="rounded-xl border border-slate-200 bg-white p-6 hover:shadow-lg transition-shadow duration-200">
+            <h3 class="font-semibold text-slate-900">Growth Hacking Your Way to Success</h3>
+            <p class="text-sm text-slate-600 mt-2">Share some tips on how to grow your career and your daily life</p>
+            <a href="https://www.linkedin.com/posts/zawadrahman_professionalgrowth-continuouslearning-learning-activity-7294249585697337344-FhCH?utm_source=share&utm_medium=member_desktop&rcm=ACoAADN6CR4B5Q5XYL0LVYW8ERaGnGepjzXHQ10" target="_blank" 
+               class="mt-3 inline-flex items-center gap-2 text-sm text-slate-900 hover:underline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.05c.53-1 1.82-2.2 3.75-2.2 4 0 4.75 2.6 4.75 6V24h-4v-7.5c0-1.78-.03-4.07-2.48-4.07-2.48 0-2.86 1.94-2.86 3.94V24h-4V8z"/>
+              </svg>
+              Read on LinkedIn
+            </a>
+          </article>
+    
+          <!-- Post 3 -->
+          <article class="rounded-xl border border-slate-200 bg-white p-6 hover:shadow-lg transition-shadow duration-200">
+            <h3 class="font-semibold text-slate-900">Smart Sales: Relationship and Trust Over Pushy Deals</h3>
+            <p class="text-sm text-slate-600 mt-2">A few months ago, I struggled with sales—constant follow-ups, deals falling through, and feeling drained. I realized the key isn’t just selling, but understanding customer problems, building trust, and maintaining quality.</p>
+            <a href="https://www.linkedin.com/posts/zawadrahman_sales-growth-salestip-activity-7365352185930452992-2RMI?utm_source=share&utm_medium=member_desktop&rcm=ACoAADN6CR4B5Q5XYL0LVYW8ERaGnGepjzXHQ10" target="_blank" 
+               class="mt-3 inline-flex items-center gap-2 text-sm text-slate-900 hover:underline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.05c.53-1 1.82-2.2 3.75-2.2 4 0 4.75 2.6 4.75 6V24h-4v-7.5c0-1.78-.03-4.07-2.48-4.07-2.48 0-2.86 1.94-2.86 3.94V24h-4V8z"/>
+              </svg>
+              Read on LinkedIn
+            </a>
+          </article>
+    
+        </div>
+      </div>
+    </section>
+    
+    <!-- Achievements -->
+    <section class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center">Achievements</h2>
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
+            <p class="text-3xl font-bold text-slate-900">99.95%</p>
+            <p class="text-sm text-slate-600 mt-1">Uptime across core services</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
+            <p class="text-3xl font-bold text-slate-900">10000+</p>
+            <p class="text-sm text-slate-600 mt-1">Handled clients over the last 9 months</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
+            <p class="text-3xl font-bold text-slate-900">1.7 Million</p>
+            <p class="text-sm text-slate-600 mt-1">Sales Generation</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6 text-center">
+            <p class="text-3xl font-bold text-slate-900">98%</p>
+            <p class="text-sm text-slate-600 mt-1">Customer Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume CTA -->
+    <section class="py-12 bg-slate-900">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Grab the Resume</h2>
+        <p class="mt-3 text-slate-300">Full experience, projects, and results. PDF download.</p>
+        <a href="https://drive.google.com/uc?export=download&id=1v_Soq-C474jqrTfLN6AqFBUhsYZcN2jr" download
+           class="mt-6 inline-flex items-center gap-2 bg-white text-slate-900 px-6 py-3 rounded-md font-medium hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-white"
+           aria-label="Download resume as PDF">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 16l4-5h-3V4h-2v7H8l4 5zm-7 2h14v2H5v-2z"/>
+          </svg>
+          Download PDF
+        </a>
+      </div>
+    </section>
+    
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center">Contact</h2>
+    
+        <div class="mt-10 grid lg:grid-cols-2 gap-8">
+          <!-- Left: Contact Form -->
+          <div class="rounded-xl border-2 border-slate-400 bg-white p-6 shadow-sm">
+            <h3 class="font-semibold text-slate-900">Let’s build something</h3>
+            <p class="text-sm text-slate-600 mt-1">Send a message—quick context is enough. I’ll reply within 24 hours.</p>
+            
+            <!-- Formspree Form -->
+            <form id="contactForm" action="https://formspree.io/f/xdkwzzpz" method="POST" class="mt-4 space-y-3">
+              <div>
+                <label for="name" class="block text-sm font-medium text-slate-700">Name</label>
+                <input id="name" name="name" type="text" required placeholder="Your name" 
+                       class="mt-1 block w-full rounded-md border-2 border-slate-400 focus:ring-slate-500 focus:border-slate-500 transition duration-200" />
+              </div>
+            
+              <div>
+                <label for="email" class="block text-sm font-medium text-slate-700">Email</label>
+                <input id="email" name="email" type="email" required placeholder="abdzawad00007@gmail.com" 
+                       class="mt-1 block w-full rounded-md border-2 border-slate-400 focus:ring-slate-500 focus:border-slate-500 transition duration-200" />
+              </div>
+            
+              <div>
+                <label for="message" class="block text-sm font-medium text-slate-700">Message</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Project goals, timeline, budget…" 
+                          class="mt-1 block w-full rounded-md border-2 border-slate-400 focus:ring-slate-500 focus:border-slate-500 transition duration-200"></textarea>
+              </div>
+            
+              <button type="submit" 
+                      class="inline-flex items-center gap-2 bg-slate-900 text-white px-5 py-3 rounded-md text-sm font-medium hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:ring-offset-1 transition duration-200">
+                <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M2 21l21-9L2 3v7l15 2L2 14z"/>
+                </svg>
+                Send message
+              </button>
+               <!-- Success / Error message -->
+  <p id="formStatus" class="text-xs text-slate-500 mt-2" aria-live="polite"></p>
+</form>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('formStatus');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); // prevent default form submission
+    const data = new FormData(form);
+
+    fetch(form.action, {
+      method: form.method,
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    })
+    .then(response => {
+      if (response.ok) {
+        status.textContent = "✅ Your message has been sent!";
+        form.reset();
+      } else {
+        response.json().then(data => {
+          if (data.errors) {
+            status.textContent = "❌ Error: " + data.errors.map(e => e.message).join(", ");
+          } else {
+            status.textContent = "❌ Something went wrong. Please try again.";
+          }
+        })
+      }
+    })
+    .catch(() => {
+      status.textContent = "❌ Something went wrong. Please try again.";
+    });
+  });
+</script>
+            </form>
+          </div>
+    
+    
+          <!-- Right Contact Info Box -->
+         
+          <div class="rounded-xl border-2 border-slate-400 bg-white p-6 shadow-sm flex flex-col justify-center">
+
+            <h3 class="font-semibold text-slate-900">Contact Info</h3>
+            <p class="text-sm text-slate-600 mt-1">You can also reach me via:</p>
+            <ul class="mt-4 space-y-3 text-sm">
+              <!-- Email -->
+              <li class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     fill="currentColor" 
+                     viewBox="0 0 24 24" 
+                     class="w-5 h-5 text-red-500">
+                  <path d="M2 4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v16a2 
+                           2 0 0 1-2 2H4a2 2 0 0 1-2-2V4zm2 
+                           0v.511l8 6.4 8-6.4V4H4zm16 
+                           2.489-6.635 5.307L20 
+                           17.5V6.489zM4 6.489V17.5l6.635-5.704L4 6.489z"/>
+                </svg>
+                <a href="mailto:abdzawad00007@gmail.com" 
+                   class="font-bold text-slate-900 hover:underline">
+                   abdzawad00007@gmail.com
+                </a>
+              </li>
+            
+              <!-- LinkedIn -->
+              <li class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     viewBox="0 0 24 24" 
+                     fill="currentColor" 
+                     class="w-5 h-5 text-blue-600">
+                  <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 
+                           6S0 4.88 0 3.5 1.12 1 2.5 
+                           1s2.48 1.12 2.48 2.5zM.5 
+                           8h4V24h-4V8zm7.5 0h3.8v2.2h.05c.53-1 
+                           1.82-2.2 3.75-2.2 4 0 4.75 
+                           2.6 4.75 6V24h-4v-7.5c0-1.78-.03-4.07-2.48-4.07-2.48 
+                           0-2.86 1.94-2.86 3.94V24h-4V8z"/>
+                </svg>
+                <a href="https://www.linkedin.com/in/zawadrahman" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="font-bold text-slate-900 hover:underline">
+                   zawadrahman
+                </a>
+              </li>
+            
+              
+              <!-- WhatsApp -->
+              <li class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     viewBox="0 0 24 24" 
+                     fill="currentColor" 
+                     class="w-5 h-5 text-green-600">
+                  <path d="M20.52 3.48A11.84 11.84 0 0 0 
+                           12 .5C5.64.5.5 5.64.5 
+                           12c0 2.11.55 4.17 1.6 
+                           5.98L.5 23.5l5.66-1.56A11.48 
+                           11.48 0 0 0 12 23.5c6.36 0 
+                           11.5-5.14 11.5-11.5 
+                           0-3.07-1.2-5.96-3.48-8.02zM12 
+                           21a9.5 9.5 0 0 1-4.84-1.3l-.35-.2-3.36.92.9-3.28-.22-.34A9.48 
+                           9.48 0 0 1 2.5 12c0-5.24 4.26-9.5 
+                           9.5-9.5 2.54 0 4.93.99 6.72 
+                           2.78A9.48 9.48 0 0 1 21.5 12c0 
+                           5.24-4.26 9.5-9.5 9.5zm5.16-7.33c-.28-.14-1.66-.82-1.91-.91-.25-.1-.43-.14-.61.14-.18.28-.7.91-.85 
+                           1.09-.16.18-.31.21-.59.07-.28-.14-1.2-.44-2.28-1.39-.84-.75-1.41-1.68-1.57-1.96-.16-.28-.02-.43.12-.57.12-.12.28-.31.42-.46.14-.16.18-.28.28-.46.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.28-.96.93-.96 
+                           2.27s.98 2.64 1.12 2.82c.14.18 
+                           1.93 2.94 4.68 4.13.65.28 
+                           1.16.45 1.56.58.65.21 1.24.18 
+                           1.71.11.52-.08 1.66-.68 1.89-1.33.23-.65.23-1.21.16-1.33-.07-.11-.25-.18-.52-.32z"/>
+                </svg>
+                <a href="https://wa.me/8801955845517" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="font-bold text-slate-900 hover:underline">
+                   +8801955845517
+                </a>
+              </li>
+              <!-- GitHub -->
+              <li class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     viewBox="0 0 24 24" 
+                     fill="currentColor" 
+                     class="w-5 h-5 text-gray-800">
+                  <path d="M12 .5C5.65.5.5 5.65.5 
+                           12c0 5.1 3.29 9.41 7.86 
+                           10.95.58.11.79-.25.79-.56 
+                           0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.3-1.7-1.3-1.7-1.07-.74.08-.72.08-.72 
+                           1.18.08 1.8 1.21 1.8 1.21 
+                           1.05 1.79 2.75 1.27 3.42.97.11-.76.41-1.27.74-1.56-2.55-.29-5.23-1.27-5.23-5.65 
+                           0-1.25.45-2.27 1.19-3.07-.12-.29-.52-1.46.11-3.04 
+                           0 0 .97-.31 3.18 1.18a11.04 
+                           11.04 0 0 1 5.79 0c2.2-1.49 
+                           3.17-1.18 3.17-1.18.63 1.58.23 
+                           2.75.11 3.04.74.8 1.19 
+                           1.82 1.19 3.07 0 4.39-2.69 
+                           5.36-5.25 5.65.42.36.79 1.08.79 
+                           2.18 0 1.57-.01 2.84-.01 3.23 
+                           0 .31.21.68.8.56A10.51 10.51 0 0 0 
+                           23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/>
+                </svg>
+                <a href="https://github.com/zawad17" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="font-bold text-slate-900 hover:underline">
+                   zawad17
+                </a>
+              </li>
+            
+            </ul>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="reviews" class="py-16 bg-slate-50">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl font-semibold text-center text-slate-800 mb-8">
+          Client Reviews & Ratings
+        </h2>
+    
+        <!-- Review Form -->
+        <form id="reviewForm" class="space-y-4 mb-10 bg-white p-6 rounded-2xl shadow">
+          <input type="text" id="clientName" placeholder="Your Name" class="w-full p-2 rounded border" required />
+          <select id="clientRating" class="w-full p-2 rounded border" required>
+            <option value="">Select Rating</option>
+            <option value="5">⭐⭐⭐⭐⭐ (Excellent)</option>
+            <option value="4">⭐⭐⭐⭐ (Good)</option>
+            <option value="3">⭐⭐⭐ (Average)</option>
+            <option value="2">⭐⭐ (Poor)</option>
+            <option value="1">⭐ (Bad)</option>
+          </select>
+          <textarea id="clientComment" rows="3" placeholder="Write your review..." class="w-full p-2 rounded border" required></textarea>
+          <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded-lg">Submit Review</button>
+        </form>
+    
+        <!-- Display Reviews -->
+        <div id="reviewList" class="space-y-4"></div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-slate-600">© <span id="year"></span> K M ZAWAD BIN RAHMAN. All rights reserved.</p>
+        <div class="flex items-center gap-4 text-sm">
+          <a href="#projects" class="text-slate-600 hover:text-slate-900">Projects</a>
+          <a href="#services" class="text-slate-600 hover:text-slate-900">Services</a>
+          <a href="#contact" class="text-slate-600 hover:text-slate-900">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- All JavaScript functionality is now in script.js -->
+</body>
+</html>
